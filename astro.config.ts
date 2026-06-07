@@ -3,7 +3,8 @@ import { defineConfig } from "astro/config";
 import astroTypesafeRoutes from "astro-typesafe-routes";
 
 export default defineConfig({
+  integrations: [astroTypesafeRoutes()],
   vite: {
-    plugins: [tailwindcss(), astroTypesafeRoutes()],
+    plugins: [tailwindcss()],
   },
 });
